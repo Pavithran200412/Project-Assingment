@@ -1,7 +1,11 @@
--- Library Management System: database schema
-CREATE DATABASE IF NOT EXISTS Library;
-USE Library;
+--Creating Database
+CREATE DATABASE LibraryDB;
 
+--Using Database
+USE LibraryDB;
+
+
+--Creation Tables
 CREATE TABLE Books (
     book_id INT PRIMARY KEY,
     book_name VARCHAR(100) NOT NULL,
